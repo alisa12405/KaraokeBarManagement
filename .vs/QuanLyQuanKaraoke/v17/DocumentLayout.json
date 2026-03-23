@@ -1,0 +1,345 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|e:\\laptrinh\\c#\\quanlyquankaraoke\\frmtktonkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmtktonkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|e:\\laptrinh\\c#\\quanlyquankaraoke\\frmtktonkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmtktonkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmthongkedoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmthongkedoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmthongkedoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmthongkedoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|e:\\laptrinh\\c#\\quanlyquankaraoke\\frmcongno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmcongno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|e:\\laptrinh\\c#\\quanlyquankaraoke\\frmcongno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmcongno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\public.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:public.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|e:\\laptrinh\\c#\\quanlyquankaraoke\\frmqlnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmqlnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|e:\\laptrinh\\c#\\quanlyquankaraoke\\frmqlnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmqlnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|e:\\laptrinh\\c#\\quanlyquankaraoke\\frmmathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmmathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|e:\\laptrinh\\c#\\quanlyquankaraoke\\frmmathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmmathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|e:\\laptrinh\\c#\\quanlyquankaraoke\\frmchitiethoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmchitiethoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|e:\\laptrinh\\c#\\quanlyquankaraoke\\frmgiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmgiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|e:\\laptrinh\\c#\\quanlyquankaraoke\\frmgiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmgiaodich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|e:\\laptrinh\\c#\\quanlyquankaraoke\\frmquanlysdphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmquanlysdphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmchitiethoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmchitiethoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmnhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmchitiethoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmchitiethoadonnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmquanlysdphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D04EA8F-8165-406B-BF2F-CCF6268AF8C3}|QuanLyQuanKaraoke.csproj|solutionrelative:frmquanlysdphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 209,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmTKTonKho.cs",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmTKTonKho.cs",
+              "RelativeDocumentMoniker": "frmTKTonKho.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmTKTonKho.cs",
+              "RelativeToolTip": "frmTKTonKho.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T16:02:11.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmTKTonKho.cs [Design]",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmTKTonKho.cs",
+              "RelativeDocumentMoniker": "frmTKTonKho.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmTKTonKho.cs [Design]",
+              "RelativeToolTip": "frmTKTonKho.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T16:02:10.473Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmCongNo.cs",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmCongNo.cs",
+              "RelativeDocumentMoniker": "frmCongNo.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmCongNo.cs",
+              "RelativeToolTip": "frmCongNo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T16:01:04.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmCongNo.cs [Design]",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmCongNo.cs",
+              "RelativeDocumentMoniker": "frmCongNo.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmCongNo.cs [Design]",
+              "RelativeToolTip": "frmCongNo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T16:01:02.002Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmQLNhanVien.cs",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmQLNhanVien.cs",
+              "RelativeDocumentMoniker": "frmQLNhanVien.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmQLNhanVien.cs",
+              "RelativeToolTip": "frmQLNhanVien.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAcwL0AAACVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T15:48:57.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmGiaoDich.cs [Design]",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmGiaoDich.cs",
+              "RelativeDocumentMoniker": "frmGiaoDich.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmGiaoDich.cs [Design]",
+              "RelativeToolTip": "frmGiaoDich.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T15:39:51.309Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmChiTietHoaDonBan.cs [Design]",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmChiTietHoaDonBan.cs",
+              "RelativeDocumentMoniker": "frmChiTietHoaDonBan.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmChiTietHoaDonBan.cs [Design]",
+              "RelativeToolTip": "frmChiTietHoaDonBan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T15:39:21.683Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmMatHang.cs",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmMatHang.cs",
+              "RelativeDocumentMoniker": "frmMatHang.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmMatHang.cs",
+              "RelativeToolTip": "frmMatHang.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAvwGAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T15:24:57.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmThongKeDoanhThu.cs [Design]",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmThongKeDoanhThu.cs",
+              "RelativeDocumentMoniker": "frmThongKeDoanhThu.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmThongKeDoanhThu.cs [Design]",
+              "RelativeToolTip": "frmThongKeDoanhThu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T15:04:53.025Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmThongKeDoanhThu.cs",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmThongKeDoanhThu.cs",
+              "RelativeDocumentMoniker": "frmThongKeDoanhThu.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmThongKeDoanhThu.cs",
+              "RelativeToolTip": "frmThongKeDoanhThu.cs",
+              "ViewState": "AgIAACMBAAAAAAAAAAAnwEAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T15:05:23.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmGiaoDich.cs",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmGiaoDich.cs",
+              "RelativeDocumentMoniker": "frmGiaoDich.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmGiaoDich.cs",
+              "RelativeToolTip": "frmGiaoDich.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T15:39:52.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmQLNhanVien.cs [Design]",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmQLNhanVien.cs",
+              "RelativeDocumentMoniker": "frmQLNhanVien.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmQLNhanVien.cs [Design]",
+              "RelativeToolTip": "frmQLNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T15:48:15.669Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmMatHang.cs [Design]",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmMatHang.cs",
+              "RelativeDocumentMoniker": "frmMatHang.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmMatHang.cs [Design]",
+              "RelativeToolTip": "frmMatHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T15:24:56.209Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Public.cs",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\Public.cs",
+              "RelativeDocumentMoniker": "Public.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\Public.cs",
+              "RelativeToolTip": "Public.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwL0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T13:35:19.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmQuanLySDPhong.cs",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmQuanLySDPhong.cs",
+              "RelativeDocumentMoniker": "frmQuanLySDPhong.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmQuanLySDPhong.cs",
+              "RelativeToolTip": "frmQuanLySDPhong.cs",
+              "ViewState": "AgIAAGUBAAAAAAAAAAAAwH4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T14:24:27.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmChiTietHoaDonNhap.cs [Design]",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmChiTietHoaDonNhap.cs",
+              "RelativeDocumentMoniker": "frmChiTietHoaDonNhap.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmChiTietHoaDonNhap.cs [Design]",
+              "RelativeToolTip": "frmChiTietHoaDonNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T14:14:51.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmNhapHang.cs",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmNhapHang.cs",
+              "RelativeDocumentMoniker": "frmNhapHang.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmNhapHang.cs",
+              "RelativeToolTip": "frmNhapHang.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAADwv6kAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T14:09:25.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmChiTietHoaDonNhap.cs",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmChiTietHoaDonNhap.cs",
+              "RelativeDocumentMoniker": "frmChiTietHoaDonNhap.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmChiTietHoaDonNhap.cs",
+              "RelativeToolTip": "frmChiTietHoaDonNhap.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAYwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T14:14:53.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmNhapHang.cs [Design]",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmNhapHang.cs",
+              "RelativeDocumentMoniker": "frmNhapHang.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmNhapHang.cs [Design]",
+              "RelativeToolTip": "frmNhapHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T14:09:22.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmQuanLySDPhong.cs [Design]",
+              "DocumentMoniker": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmQuanLySDPhong.cs",
+              "RelativeDocumentMoniker": "frmQuanLySDPhong.cs",
+              "ToolTip": "E:\\LapTrinh\\C#\\QuanLyQuanKaraoke\\frmQuanLySDPhong.cs [Design]",
+              "RelativeToolTip": "frmQuanLySDPhong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T14:24:25.676Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
